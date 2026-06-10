@@ -12,5 +12,6 @@ export default function Button(props) {
     <button onClick={props.onClick} className={className}>
       {props.label}
     </button>
+    
   );
 }
