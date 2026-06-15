@@ -1,26 +1,20 @@
-import Counter from "./counter";
-import ChangeTheme from "./ChangeTheme";
-import GoogleTabs from "./GoogleTabs";
-import TodosCrud from "./TodosCrud";
-import Button from "./Button"
 
-export default function App() {
-  const handleButtonClick = () => {
-  };
-
+import ProductsListApi from "./ProductlistApi";
+ export default function App() {
   return (
-    <>
-     {/* <header>header</header>
-      <Counter />
-      <ChangeTheme />
-      <GoogleTabs /> */}
-      <TodosCrud />
-      
-      <Button 
-        onClick={handleButtonClick} 
-        size="lg" 
-        rounded="rounded" 
-      />
-    </>
+    <div>
+      {/* <Counter/>  
+        <Courses />  
+       <br />
+    <br />
+    <br />  
+        <Todos />   /}
+      {/ <ChangeTheme /> /}
+      {/ <RenderPage/> /}
+      {/ <TodosCrud/> /}
+      {/ <Modaloverlay/> /}
+      {/ <TodosCrud/> */}
+      <ProductsListApi/>
+     </div>
   );
 }
